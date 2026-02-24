@@ -82,8 +82,32 @@ export default function Home() {
         {/* Hesaplayıcı */}
         <Calculator lang={lang} />
 
+        {/* Source Code Banner */}
+        <div className="mt-10 rounded-2xl border border-violet-500/20 p-5 flex flex-col sm:flex-row items-center justify-between gap-4"
+          style={{ background: "rgba(124,58,237,0.08)" }}>
+          <div>
+            <p className="text-sm font-semibold text-violet-300 mb-0.5">
+              {lang === "tr" ? "Kaynak Kodunu İndir" : "Get the Source Code"}
+            </p>
+            <p className="text-xs text-white/40">
+              {lang === "tr"
+                ? "Next.js 14 + TypeScript + Tailwind — Vercel'e 5 dakikada deploy et"
+                : "Next.js 14 + TypeScript + Tailwind — Deploy to Vercel in 5 minutes"}
+            </p>
+          </div>
+          <a
+            href="https://baberldn.lemonsqueezy.com/checkout/buy/6c5c0d1e-975b-47e9-bd60-3191e65c623a"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 px-5 py-2.5 rounded-xl font-bold text-sm text-white transition-all duration-200 hover:opacity-90 hover:scale-105"
+            style={{ background: "linear-gradient(to right, #7c3aed, #0891b2)" }}
+          >
+            {lang === "tr" ? "Satın Al — $19" : "Buy Source Code — $19"}
+          </a>
+        </div>
+
         {/* Alt bilgi */}
-        <div className="text-center mt-12">
+        <div className="text-center mt-8">
           <p className="text-sm" style={{ color: "rgba(255,255,255,0.25)" }}>
             {tx.disclaimer}
           </p>
